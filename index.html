@@ -1,1 +1,340 @@
-<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/privacy"><link rel="canonical" href="/privacy"><title>Felt</title><a href="/privacy">Privacy policy</a>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felt · Join the waitlist</title>
+<meta name="description" content="You know how to let go. Then the moment comes. Felt is an iPhone app for that moment: one question at a time, in your own words. Join the waitlist.">
+<link rel="canonical" href="https://get-felt.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://get-felt.com/">
+<meta property="og:title" content="Felt · Join the waitlist">
+<meta property="og:description" content="You know how to let go. Then the moment comes. Felt is an iPhone app for that moment.">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/fraunces-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: Fraunces; src: url(/fonts/fraunces-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: Fraunces; src: url(/fonts/fraunces-500.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: Spectral; src: url(/fonts/spectral-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+  @font-face { font-family: Inter; src: url(/fonts/inter-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: Inter; src: url(/fonts/inter-500.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: Inter; src: url(/fonts/inter-600.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+
+  :root {
+    /* Felt "Moss" tokens, from the app's design-system/theme.css */
+    --paper: #F6F1E7; --card: #FBF8F1; --stone-150: #EFE8DA; --hairline: #E4DCCC; --stone-300: #D2C7B0;
+    --ink: #2E2A24; --soft: #6F6759; --faint: #746A58; --stone-500: #8A7F6C;
+    --olive: #4E5A48; --olive-700: #3F4939; --olive-100: #DCE0D5; --brick: #96513F;
+    --display: Fraunces, Georgia, "Times New Roman", serif;
+    --voice: Spectral, Georgia, "Times New Roman", serif;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --radius: 10px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    background: radial-gradient(120% 80% at 85% 35%, var(--card) 0%, var(--paper) 55%) var(--paper);
+    color: var(--ink); font: 400 1rem/1.6 var(--body);
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; border-radius: 4px; }
+
+  /* Layout: padding-global > container > content */
+  .padding-global { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .container-large { width: 100%; max-width: 72rem; margin: 0 auto; }
+  .main-wrapper { flex: 1; display: flex; align-items: center; }
+  .section-hero { width: 100%; padding: 4.5rem 0 4rem; }
+  .hero_layout { display: grid; grid-template-columns: 52% 1fr; column-gap: 6%; align-items: center; }
+
+  /* Left column */
+  .hero_content { max-width: 34rem; }
+  .brand { display: inline-flex; align-items: center; gap: 0.625rem; text-decoration: none; margin-bottom: 2.75rem; }
+  .brand_mark { width: 2.25rem; height: 2.25rem; border-radius: 0.6rem; background: var(--olive); display: grid; place-items: center; }
+  .brand_mark span { width: 0.625rem; height: 0.625rem; border-radius: 50%; background: var(--paper); }
+  .brand_word { font-family: var(--display); font-weight: 500; font-size: 1.75rem; letter-spacing: -0.02em; line-height: 1; }
+  .heading-hero {
+    font-family: var(--display); font-weight: 400; margin: 0 0 1.5rem;
+    font-size: clamp(2.5rem, 1.2rem + 3.2vw, 4rem); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance;
+  }
+  .heading-hero span { display: block; }
+  .heading-hero em { font-style: normal; color: var(--soft); display: block; }
+  .text-lead { font-size: 1.1875rem; line-height: 1.6; color: var(--soft); margin: 0 0 2.25rem; max-width: 30rem; }
+  .text-lead strong { color: var(--ink); font-weight: 500; }
+
+  /* Form */
+  .waitlist_form { display: flex; gap: 0.5rem; max-width: 30rem; }
+  .waitlist_input {
+    flex: 1 1 auto; min-width: 0; height: 3.5rem; padding: 0 1.125rem;
+    font: 400 1.0625rem var(--body); color: var(--ink);
+    background: var(--card); border: 1px solid var(--stone-300); border-radius: var(--radius);
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .waitlist_input::placeholder { color: var(--stone-500); }
+  .waitlist_input:hover { border-color: var(--stone-500); }
+  .waitlist_input:focus { outline: none; border-color: var(--olive); box-shadow: 0 0 0 3px var(--olive-100); }
+  .waitlist_input[aria-invalid="true"] { border-color: var(--brick); }
+  .button {
+    flex: 0 0 auto; height: 3.5rem; padding: 0 1.5rem; cursor: pointer;
+    font: 600 1.0625rem var(--body); color: var(--card); letter-spacing: -0.005em;
+    background: var(--olive); border: 0; border-radius: var(--radius);
+    transition: background-color .15s, transform .15s;
+  }
+  .button:hover { background: var(--olive-700); }
+  .button:active { transform: translateY(1px); }
+  .button:focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
+  .button[disabled] { cursor: progress; opacity: .75; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+  .form_message { min-height: 1.4rem; margin: 0.5rem 0 0; font-size: 0.9375rem; color: var(--brick); }
+  .form_success { display: none; max-width: 30rem; padding: 1.25rem 1.375rem; background: var(--card); border: 1px solid var(--hairline); border-radius: var(--radius); }
+  .form_success-title { font-family: var(--display); font-size: 1.375rem; font-weight: 500; letter-spacing: -0.01em; margin: 0 0 0.25rem; }
+  .form_success p { margin: 0; color: var(--soft); }
+  .is-done .waitlist_form, .is-done .form_message { display: none; }
+  .is-done .form_success { display: block; }
+
+  .hero_notes { margin-top: 1rem; max-width: 30rem; display: grid; gap: 0.75rem; font-size: 0.9375rem; line-height: 1.55; color: var(--faint); }
+  .hero_notes p { margin: 0; }
+  .hero_notes a { color: var(--soft); text-underline-offset: 3px; text-decoration-color: var(--stone-300); }
+  .hero_notes a:hover { color: var(--ink); text-decoration-color: currentColor; }
+
+  /* Phone */
+  .hero_visual { display: flex; justify-content: center; }
+  .phone {
+    position: relative; width: 19.5rem; aspect-ratio: 9 / 19.2; padding: 0.7rem;
+    background: #1d1a16; border-radius: 3.1rem;
+    box-shadow: 0 0 0 1px #3a342c inset, 0 2px 2px rgba(46,42,36,.06), 0 30px 60px -18px rgba(46,42,36,.35), 0 60px 120px -40px rgba(46,42,36,.25);
+  }
+  .phone_screen { position: relative; height: 100%; overflow: hidden; border-radius: 2.45rem; background: var(--paper); display: flex; flex-direction: column; }
+  .phone_island { position: absolute; top: 0.6rem; left: 50%; transform: translateX(-50%); width: 5.6rem; height: 1.6rem; border-radius: 1rem; background: #1d1a16; z-index: 2; }
+  .phone_status { display: flex; justify-content: space-between; align-items: center; padding: 0.85rem 1.6rem 0; height: 2.75rem; font: 600 0.8125rem var(--body); color: var(--ink); }
+  .phone_status-icons { display: flex; gap: 0.3rem; align-items: center; }
+  .phone_status-icons i { display: block; background: var(--ink); border-radius: 1px; }
+  .phone_body { flex: 1; display: flex; flex-direction: column; padding: 0.9rem 1.35rem 1.35rem; }
+  .phone_back { font-size: 0.8125rem; color: var(--soft); margin-bottom: 1.6rem; }
+  .phone_heading { font-family: var(--display); font-size: 1.6rem; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 0.9rem; }
+  .phone_write { font-family: var(--voice); font-style: italic; font-size: 1.125rem; line-height: 1.45; min-height: 3.3rem; color: var(--ink); }
+  .phone_write.is-placeholder { color: var(--stone-500); }
+  .phone_caret { display: inline-block; width: 1.5px; height: 1.15em; margin-left: 1px; vertical-align: -0.2em; background: var(--olive); animation: blink 1.1s steps(1) infinite; }
+  .phone_eyebrow { margin: 1.1rem 0 0.5rem; font-size: 0.625rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--faint); }
+  .phone_examples { list-style: none; margin: 0; padding: 0; }
+  .phone_examples li { font-family: var(--voice); font-style: italic; font-size: 0.9375rem; line-height: 1.45; padding: 0.3rem 0; color: var(--soft); transition: color .3s; }
+  .phone_examples li.is-active { color: var(--ink); }
+  .phone_dismiss { margin-top: 0.6rem; font-size: 0.75rem; font-weight: 500; color: var(--faint); }
+  .phone_begin { margin-top: auto; height: 2.9rem; border-radius: var(--radius); background: var(--ink); color: var(--card); display: grid; place-items: center; font-weight: 600; font-size: 0.9375rem; }
+  .phone_home { width: 7rem; height: 0.28rem; border-radius: 1rem; background: var(--ink); opacity: .85; margin: 0.6rem auto 0; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* Footer */
+  .footer { padding-top: 1.5rem; padding-bottom: 2rem; }
+  .footer_layout { border-top: 1px solid var(--hairline); padding-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; justify-content: space-between; font-size: 0.8125rem; line-height: 1.55; color: var(--faint); }
+  .footer_care { max-width: 40rem; margin: 0; }
+  .footer_links { display: flex; gap: 1.25rem; margin: 0; }
+  .footer a { color: var(--soft); text-underline-offset: 3px; text-decoration-color: var(--stone-300); }
+  .footer a:hover { color: var(--ink); text-decoration-color: currentColor; }
+
+  /* Tablet and down: stack, phone under the form */
+  @media (max-width: 991px) {
+    .section-hero { padding: 3.5rem 0 3rem; }
+    .hero_layout { grid-template-columns: 1fr; row-gap: 3.5rem; }
+    .hero_content { max-width: 36rem; margin: 0 auto; }
+    .hero_visual { justify-content: center; }
+  }
+  @media (max-width: 767px) {
+    .section-hero { padding: 2.25rem 0 2.5rem; }
+    .brand { margin-bottom: 2rem; }
+    .heading-hero { margin-bottom: 1.25rem; }
+    .text-lead { font-size: 1.0625rem; margin-bottom: 1.75rem; }
+    .hero_layout { row-gap: 3rem; }
+    .phone { width: 17rem; }
+    .phone_heading { font-size: 1.4rem; }
+    .footer_layout { flex-direction: column; }
+  }
+  @media (max-width: 479px) {
+    .waitlist_form { flex-direction: column; }
+    .button { width: 100%; }
+  }
+  @media (min-width: 1920px) {
+    .container-large { max-width: 80rem; }
+    .phone { width: 21.5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .phone_caret { animation: none; }
+    .button, .waitlist_input, .phone_examples li { transition: none; }
+  }
+</style>
+</head>
+<body>
+<div class="main-wrapper">
+  <header class="section-hero">
+    <div class="padding-global">
+      <div class="container-large">
+        <div class="hero_layout">
+          <div class="hero_content">
+            <a class="brand" href="/" aria-label="Felt, home">
+              <span class="brand_mark" aria-hidden="true"><span></span></span>
+              <span class="brand_word">Felt</span>
+            </a>
+            <h1 class="heading-hero"><span>You know how to let go.</span> <em>Then the moment comes.</em></h1>
+            <p class="text-lead"><strong>Felt is an iPhone app for that moment.</strong> It asks one question at a time about what keeps coming back, and you answer in your own words. Nothing is counted.</p>
+
+            <div class="waitlist" id="waitlist">
+              <form class="waitlist_form" novalidate>
+                <label class="sr-only" for="email">Your email</label>
+                <input class="waitlist_input" id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="Your email" required aria-describedby="form-message">
+                <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+                <button class="button" type="submit">Join the waitlist</button>
+              </form>
+              <p class="form_message" id="form-message" role="alert" aria-live="polite"></p>
+              <div class="form_success" role="status" aria-live="polite" tabindex="-1">
+                <p class="form_success-title">You're on the list.</p>
+                <p>Rob will write to you himself when there is a place.</p>
+              </div>
+            </div>
+
+            <div class="hero_notes">
+              <p>The first test is small and by invitation: on iPhone, in English, for adults living in the Netherlands. Somewhere else? Join anyway, the list is for later rounds too.</p>
+              <p>Your email is used for one thing: an invitation to Felt. No newsletter. It is stored in the EU, and Rob deletes it whenever you ask at <a href="mailto:hello@robswagten.com">hello@robswagten.com</a>.</p>
+            </div>
+          </div>
+
+          <div class="hero_visual" aria-hidden="true">
+            <div class="phone">
+              <div class="phone_screen">
+                <div class="phone_island"></div>
+                <div class="phone_status">
+                  <span>9:41</span>
+                  <span class="phone_status-icons"><i style="width:3px;height:5px"></i><i style="width:3px;height:7px"></i><i style="width:3px;height:9px"></i><i style="width:19px;height:9px;border-radius:2.5px;margin-left:3px"></i></span>
+                </div>
+                <div class="phone_body">
+                  <div class="phone_back">‹ back</div>
+                  <p class="phone_heading">I want to let go of...</p>
+                  <div class="phone_write is-placeholder"><span class="phone_typed">a few words is enough</span><span class="phone_caret"></span></div>
+                  <p class="phone_eyebrow">Ways this has been said</p>
+                  <ul class="phone_examples">
+                    <li>the stress from work</li>
+                    <li>the constant feeling that I'm in a rush</li>
+                    <li>feeling like I have to earn my place</li>
+                    <li>how much I worry about what others think</li>
+                    <li>the grief I keep postponing</li>
+                  </ul>
+                  <div class="phone_dismiss">Never mind</div>
+                  <div class="phone_begin">Begin</div>
+                  <div class="phone_home"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>
+
+<footer class="footer padding-global">
+  <div class="container-large">
+    <div class="footer_layout">
+      <p class="footer_care">Felt is a reflection tool, not therapy and not for a crisis. In danger, call 112. If you are thinking about suicide, call 113 or chat at <a href="https://www.113.nl" target="_blank" rel="noopener">113.nl</a>: free, anonymous, day and night.</p>
+      <p class="footer_links"><a href="/privacy">Privacy policy</a><a href="/terms">Terms of use</a><a href="https://robswagten.com" target="_blank" rel="noopener">Made by Rob Swagten</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Waitlist signups go to the waitlist_signups table in Felt's Supabase (EU).
+  // The publishable key is public by design: the table only accepts inserts.
+  var CONFIG = {
+    endpoint: 'https://ghwsbtloqxvqmnpcvlhm.supabase.co/rest/v1/waitlist_signups',
+    key: 'sb_publishable_8B9pqfAhOlvgb3Hrmhz_Xw_TxqwOsxJ'
+  };
+
+  var root = document.getElementById('waitlist');
+  var form = root.querySelector('form');
+  var input = form.querySelector('#email');
+  var trap = form.querySelector('#website');
+  var button = form.querySelector('button');
+  var message = root.querySelector('.form_message');
+  var success = root.querySelector('.form_success');
+  var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function fail(text) {
+    message.textContent = text;
+    input.setAttribute('aria-invalid', 'true');
+    input.focus();
+  }
+  function done() {
+    root.classList.add('is-done');
+    success.focus();
+  }
+
+  input.addEventListener('input', function () {
+    if (message.textContent) { message.textContent = ''; input.removeAttribute('aria-invalid'); }
+  });
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var email = input.value.trim().toLowerCase();
+    if (!EMAIL.test(email)) { fail("That doesn't look like an email address yet."); return; }
+    if (trap.value) { done(); return; }
+
+    button.disabled = true;
+    button.textContent = 'Joining...';
+    fetch(CONFIG.endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'apikey': CONFIG.key,
+        'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify({ email: email, source: 'get-felt.com' })
+    }).then(function (res) {
+      // 409: this address is already on the list, which is fine.
+      if (res.ok || res.status === 409) { done(); return; }
+      throw new Error('status ' + res.status);
+    }).catch(function () {
+      button.disabled = false;
+      button.textContent = 'Join the waitlist';
+      fail("That didn't go through. Try again in a moment, or email hello@robswagten.com.");
+    });
+  });
+
+  // Phone: type the app's own example phrases into the writing surface.
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+  var write = document.querySelector('.phone_write');
+  var typed = document.querySelector('.phone_typed');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.phone_examples li'));
+  var i = 0;
+
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  async function type(text) {
+    write.classList.remove('is-placeholder');
+    for (var c = 1; c <= text.length; c++) { typed.textContent = text.slice(0, c); await wait(55 + Math.random() * 45); }
+  }
+  async function erase() {
+    var text = typed.textContent;
+    for (var c = text.length - 1; c >= 0; c--) { typed.textContent = text.slice(0, c); await wait(22); }
+  }
+  async function loop() {
+    await wait(1600);
+    while (true) {
+      var item = items[i % items.length];
+      items.forEach(function (li) { li.classList.toggle('is-active', li === item); });
+      await type(item.textContent);
+      await wait(2600);
+      await erase();
+      item.classList.remove('is-active');
+      await wait(500);
+      i++;
+    }
+  }
+  loop();
+})();
+</script>
+</body>
+</html>
